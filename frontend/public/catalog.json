@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T06:00:07Z",
- "total_titles": 96,
+ "generated_at": "2026-12-02T01:12:41Z",
+ "total_titles": 101,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 80.2,
+     "score": 81.0,
      "seeders": 290,
      "last_seen_seeders": 290
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.2,
+     "score": 84.1,
      "seeders": 445,
      "last_seen_seeders": 445
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.0,
+     "score": 73.0,
      "seeders": 95,
      "last_seen_seeders": 95
     }
@@ -4110,9 +4110,142 @@
      "score": 82.5
     }
    ]
+  },
+  "627": {
+   "tmdb_id": 627,
+   "type": "movie",
+   "title_pt_br": "Trainspotting: Sem Limites",
+   "releases": [
+    {
+     "title": "Trainspotting.1996.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:bbe5755c7844fb815cf296dbc9029df066051d85&dn=Trainspotting.1996.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 816840704,
+     "seeders": 5,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 5,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 58.0
+    },
+    {
+     "title": "Trainspotting.1996.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:7a0fb831919d18d1827850090069e3142642da38&dn=Trainspotting.1996.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 707788800,
+     "seeders": 1,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 42.5
+    }
+   ]
+  },
+  "337404": {
+   "tmdb_id": 337404,
+   "type": "movie",
+   "title_pt_br": "Cruella",
+   "releases": [
+    {
+     "title": "Cruella.2021.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:0657a6a19541a05cacecf638445b55663acd19d7&dn=Cruella.2021.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3081639034,
+     "seeders": 14,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 14,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 74.6
+    }
+   ]
+  },
+  "11778": {
+   "tmdb_id": 11778,
+   "type": "movie",
+   "title_pt_br": "O Franco Atirador",
+   "releases": [
+    {
+     "title": "The.Deer.Hunter.1978.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:a9a95cab8de2fd7ee1bbb73c30f2e031c4972aca&dn=The.Deer.Hunter.1978.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1921997864,
+     "seeders": 2,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 2,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 43.4
+    }
+   ]
+  },
+  "70": {
+   "tmdb_id": 70,
+   "type": "movie",
+   "title_pt_br": "Menina de Ouro",
+   "releases": [
+    {
+     "title": "Million.Dollar.Baby.2005.Hd.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:549bf064dbbf26d8819e870c7dce61b5d03bbb15&dn=Million.Dollar.Baby.2005.Hd.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2372969431,
+     "seeders": 4,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 4,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 47.1
+    }
+   ]
+  },
+  "449176": {
+   "tmdb_id": 449176,
+   "type": "movie",
+   "title_pt_br": "Com Amor, Simon",
+   "releases": [
+    {
+     "title": "Love.Simon.2018.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:73684d6e8cb722a779b996d8d6366166f6acc06a&dn=Love.Simon.2018.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2254857830,
+     "seeders": 1,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    },
+    {
+     "title": "Love.Simon.2018.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:58c4800793814cb9effbbf1fa7cc48c6e24f04a4&dn=Love.Simon.2018.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1288490188,
+     "seeders": 1,
+     "added_at": "2026-12-02T01:12:41Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 20
+  "prowlarr_tmdb_page": 21
  }
 }
