@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T22:42:05Z",
- "total_titles": 106,
+ "generated_at": "2026-12-05T05:59:59Z",
+ "total_titles": 111,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 80.9,
+     "score": 81.3,
      "seeders": 300,
      "last_seen_seeders": 300
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.5,
+     "score": 84.4,
      "seeders": 461,
      "last_seen_seeders": 461
     }
@@ -4272,9 +4272,254 @@
      "score": 50.0
     }
    ]
+  },
+  "152532": {
+   "tmdb_id": 152532,
+   "type": "movie",
+   "title_pt_br": "Clube de Compras Dallas",
+   "releases": [
+    {
+     "title": "Dallas.Buyers.Club.2013.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:dd2977cce7edf1fbca998a2fe3407f12beb61c4a&dn=Dallas.Buyers.Club.2013.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2372969431,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    },
+    {
+     "title": "Dallas.Buyers.Club.2013.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b25f367a44a42046d0704a0a08e8722007481ad9&dn=Dallas.Buyers.Club.2013.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1299227607,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
+  },
+  "770": {
+   "tmdb_id": 770,
+   "type": "movie",
+   "title_pt_br": "...E o Vento Levou",
+   "releases": [
+    {
+     "title": "Gone.With.The.Wind.1939.BrRip.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:1bd6246cc91284136bdb07c81a68ce983f934d4f&dn=Gone.With.The.Wind.1939.BrRip.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1567663063,
+     "seeders": 53,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 53,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 78.3
+    },
+    {
+     "title": "Gone.With.The.Wind.1939.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:97eeafdb4e21262a859d603f7854ecfa42495be6&dn=Gone.With.The.Wind.1939.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2018634629,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 42.5
+    }
+   ]
+  },
+  "962232": {
+   "tmdb_id": 962232,
+   "type": "movie",
+   "title_pt_br": "Depois do Universo",
+   "releases": [
+    {
+     "title": "Depois.Do.Universo.2022.WEBRip.2160p.HDR.x265 [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:793893a5f8169509ef50be4cf72bd69292ccb2af&dn=Depois.Do.Universo.2022.WEBRip.2160p.HDR.x265%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "4K",
+     "codec": "x265",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 63.0
+    },
+    {
+     "title": "Depois.Do.Universo.2022.WEB-DL.1080p.HDR.x265 [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:1d9ead2717ea5439a3adcb5b30b487f5879a5f56&dn=Depois.Do.Universo.2022.WEB-DL.1080p.HDR.x265%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2555505541,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "x265",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    },
+    {
+     "title": "Depois.Do.Universo.2022.WEBRip.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4aa467f6c22d07293e8bea52dde66af0fd196271&dn=Depois.Do.Universo.2022.WEBRip.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2813203578,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 57.0
+    },
+    {
+     "title": "Depois.Do.Universo.2022.WEBRip.720p.Atmos [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:1e47480de64e2ef29df43312bc9c4f8b5b323753&dn=Depois.Do.Universo.2022.WEBRip.720p.Atmos%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3854733148,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 49.5
+    }
+   ]
+  },
+  "10674": {
+   "tmdb_id": 10674,
+   "type": "movie",
+   "title_pt_br": "Mulan",
+   "releases": [
+    {
+     "title": "Mulan.Animated.1998.BRrip.1080p.x264.AC3.AAC [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:a6e7ecf9671d7902b59f743e796cfef8fc018f2f&dn=Mulan.Animated.1998.BRrip.1080p.x264.AC3.AAC%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 10,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 10,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 74.3
+    },
+    {
+     "title": "Filme.Mulan.1998.BluRay.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:87dbbfe1e2574b83dbb8c1dd08bf08882e3b4ffa&dn=Filme.Mulan.1998.BluRay.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 588251136,
+     "seeders": 2,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 2,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 57.4
+    }
+   ]
+  },
+  "597": {
+   "tmdb_id": 597,
+   "type": "movie",
+   "title_pt_br": "Titanic",
+   "releases": [
+    {
+     "title": "Titanic.1997.4k [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:33938a9745395bd2b9bd82b4fba4866f284aa482&dn=Titanic.1997.4k%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3994319585,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "4K",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 56.0
+    },
+    {
+     "title": "Titanic.1997.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:0804d193020861dc018ddcefb81ecb9129a3c14e&dn=Titanic.1997.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3038689361,
+     "seeders": 8,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 8,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 51.4
+    },
+    {
+     "title": "Titanic.1997.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:7350d6a96cf69bb601b1d208be46493da75ca79b&dn=Titanic.1997.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4670776934,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    },
+    {
+     "title": "Filme.Titanic.1997.720p.HD [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:9ea7bec55a1cedb97207833347e5d60d5b0328e3&dn=Filme.Titanic.1997.720p.HD%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1492501135,
+     "seeders": 4,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 4,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 49.1
+    },
+    {
+     "title": "Titanic.1997.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:1cf1ef93711fd74ce2a1b601c82cfc38f9f8a02b&dn=Titanic.1997.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4509715660,
+     "seeders": 1,
+     "added_at": "2026-12-05T05:59:59Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "en",
+     "dual_audio": false,
+     "score": 35.0
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 24
+  "prowlarr_tmdb_page": 25
  }
 }
