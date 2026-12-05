@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T12:25:46Z",
- "total_titles": 110,
+ "generated_at": "2026-12-05T15:15:37Z",
+ "total_titles": 114,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.4,
+     "score": 84.8,
      "seeders": 489,
      "last_seen_seeders": 489
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.6,
+     "score": 72.0,
      "seeders": 83,
      "last_seen_seeders": 83
     }
@@ -4437,9 +4437,191 @@
      "score": 35.0
     }
    ]
+  },
+  "210577": {
+   "tmdb_id": 210577,
+   "type": "movie",
+   "title_pt_br": "Garota Exemplar",
+   "releases": [
+    {
+     "title": "Gone.Girl.2014.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:a6615086c835a3681a4be692bac738407c5683ea&dn=Gone.Girl.2014.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2448131358,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    },
+    {
+     "title": "Gone.Girl.2014.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:65c836046b56662231d7c1787436af1bb0f4f876&dn=Gone.Girl.2014.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1170378588,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    },
+    {
+     "title": "Gone.Girl.2014.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:056e536dc0df1cda52124424f192abb97e31479f&dn=Gone.Girl.2014.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2662879723,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    },
+    {
+     "title": "Gone.Girl.2014.WEB-DL.1080p",
+     "magnet": "magnet:?xt=urn:btih:5e75b9e56ef8cd2ae9215db0c97970b1b1f3e2e4&dn=Gone.Girl.2014.WEB-DL.1080p&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4799625953,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 45.0
+    },
+    {
+     "title": "Gone.Girl.2014.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:5a7d77d8256fbc37e46ccb144f3745565f5e2ae2&dn=Gone.Girl.2014.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1374389534,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 42.5
+    }
+   ]
+  },
+  "69335": {
+   "tmdb_id": 69335,
+   "type": "movie",
+   "title_pt_br": "Estômago",
+   "releases": [
+    {
+     "title": "Estomago.2008.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:15101b2c2cef0c453a2251c66808e2b7dab02310&dn=Estomago.2008.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4638564679,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
+  },
+  "1084736": {
+   "tmdb_id": 1084736,
+   "type": "movie",
+   "title_pt_br": "O Conde de Monte Cristo",
+   "releases": [
+    {
+     "title": "Le.Comte.De.Monte.Cristo.2024.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:c5f049cf67d8c4fc039db634a847d292b3c42eaf&dn=Le.Comte.De.Monte.Cristo.2024.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3189013217,
+     "seeders": 109,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 109,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 79.0
+    },
+    {
+     "title": "Le.Comte.De.Monte.Cristo.2024.2160p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:f847de7f10602467f104fc3502c669861fb56771&dn=Le.Comte.De.Monte.Cristo.2024.2160p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 8546984919,
+     "seeders": 41,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 41,
+     "quality": "4K",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 78.0
+    },
+    {
+     "title": "Le.Comte.De.Monte.Cristo.2024.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:3fee443cdcb4a14fd0b27c5829357144c704c09f&dn=Le.Comte.De.Monte.Cristo.2024.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1717986918,
+     "seeders": 67,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 67,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 68.0
+    },
+    {
+     "title": "Le.Comte.De.Monte.Cristo.2024.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b3eee57283cffa2876e98b92a87edf54867c7f12&dn=Le.Comte.De.Monte.Cristo.2024.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1717986918,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    }
+   ]
+  },
+  "1578": {
+   "tmdb_id": 1578,
+   "type": "movie",
+   "title_pt_br": "Touro Indomável",
+   "releases": [
+    {
+     "title": "Touro.Indomavel.1980.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:d059dbd8b8f547cda9b6b6d75767b29357149949&dn=Touro.Indomavel.1980.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1148903751,
+     "seeders": 1,
+     "added_at": "2026-12-05T15:15:37Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 25
+  "prowlarr_tmdb_page": 26
  }
 }
