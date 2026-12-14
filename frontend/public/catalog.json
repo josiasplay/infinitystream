@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T18:13:36Z",
- "total_titles": 172,
+ "generated_at": "2026-12-14T03:16:07Z",
+ "total_titles": 176,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 81.8,
+     "score": 81.2,
      "seeders": 298,
      "last_seen_seeders": 298
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.1,
+     "score": 84.5,
      "seeders": 469,
      "last_seen_seeders": 469
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.3,
+     "score": 72.1,
      "seeders": 84,
      "last_seen_seeders": 84
     }
@@ -6387,9 +6387,149 @@
      "score": 47.0
     }
    ]
+  },
+  "113833": {
+   "tmdb_id": 113833,
+   "type": "movie",
+   "title_pt_br": "Um Coração Normal",
+   "releases": [
+    {
+     "title": "The.Normal.Heart.2014.BDRip [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:e138eff6ba678d3ab675611256c01c3600a39ad3&dn=The.Normal.Heart.2014.BDRip%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 973078528,
+     "seeders": 1,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 42.5
+    }
+   ]
+  },
+  "423612": {
+   "tmdb_id": 423612,
+   "type": "movie",
+   "title_pt_br": "Nunca Deixe de Lembrar",
+   "releases": [
+    {
+     "title": "Werk.Ohne.Autor.2019.BRRip.1080p.x264.Legendado.AC3",
+     "magnet": "magnet:?xt=urn:btih:005ff96525c132c9fed9a247bbe4908aa31a35ee&dn=Werk.Ohne.Autor.2019.BRRip.1080p.x264.Legendado.AC3&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4402341478,
+     "seeders": 3,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 52.0
+    },
+    {
+     "title": "Werk.Ohne.Autor.2019.BluRay.Legendado",
+     "magnet": "magnet:?xt=urn:btih:9f95bd016ecc0e7f2b883a08a610c9270ff2179e&dn=Werk.Ohne.Autor.2019.BluRay.Legendado&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 27.5
+    }
+   ]
+  },
+  "858024": {
+   "tmdb_id": 858024,
+   "type": "movie",
+   "title_pt_br": "Hamnet: A Vida Antes de Hamlet",
+   "releases": [
+    {
+     "title": "Hamnet.2025.WEB-DL.1080p.x264 [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ba641fa931bc4f80e744fae26d5d1c619038e78d&dn=Hamnet.2025.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3285649981,
+     "seeders": 36,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 36,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 81.1
+    }
+   ]
+  },
+  "937278": {
+   "tmdb_id": 937278,
+   "type": "movie",
+   "title_pt_br": "O Pior Vizinho do Mundo",
+   "releases": [
+    {
+     "title": "A.Man.Called.Otto.2022.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:8b4f913557fe8067177139bf892d0ad8662d81f7&dn=A.Man.Called.Otto.2022.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3178275799,
+     "seeders": 8,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 8,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 70.9
+    },
+    {
+     "title": "A.Man.Called.Otto.2022.2160P [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:0b8534078c590987850fc825079633f4aab5d584&dn=A.Man.Called.Otto.2022.2160P%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 14882061680,
+     "seeders": 6,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 6,
+     "quality": "4K",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 65.1
+    },
+    {
+     "title": "A.Man.Called.Otto.2022.1080P [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:a130c6af2ee8223bd3439406315b59ad89d50e56&dn=A.Man.Called.Otto.2022.1080P%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3414499000,
+     "seeders": 7,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 7,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    },
+    {
+     "title": "A.Man.Called.Otto.2022.480P [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:cfd0fe3128daafa5752015df325c5e157dd459cd&dn=A.Man.Called.Otto.2022.480P%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-14T03:16:07Z",
+     "last_seen_seeders": 1,
+     "quality": "480p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 35.0
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 40
+  "prowlarr_tmdb_page": 41
  }
 }
