@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T14:43:52Z",
- "total_titles": 171,
+ "generated_at": "2026-12-16T16:44:41Z",
+ "total_titles": 175,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 81.4,
+     "score": 81.7,
      "seeders": 319,
      "last_seen_seeders": 319
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.1,
+     "score": 84.7,
      "seeders": 482,
      "last_seen_seeders": 482
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.2,
+     "score": 72.3,
      "seeders": 86,
      "last_seen_seeders": 86
     }
@@ -6314,9 +6314,149 @@
      "score": 64.9
     }
    ]
+  },
+  "2108": {
+   "tmdb_id": 2108,
+   "type": "movie",
+   "title_pt_br": "Clube dos Cinco",
+   "releases": [
+    {
+     "title": "The.Breakfast.Club.1985.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:eb3c51d08d13f6d67fd1deda61deb4653e496c80&dn=The.Breakfast.Club.1985.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 700448768,
+     "seeders": 2,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 2,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 45.4
+    }
+   ]
+  },
+  "609242": {
+   "tmdb_id": 609242,
+   "type": "movie",
+   "title_pt_br": "O Roubo do Século",
+   "releases": [
+    {
+     "title": "El.Robo.Del.Siglo.2020.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ec00353cfcb18c1ca41176ff1e486251108c2b9e&dn=El.Robo.Del.Siglo.2020.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1556925644,
+     "seeders": 1,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    }
+   ]
+  },
+  "374473": {
+   "tmdb_id": 374473,
+   "type": "movie",
+   "title_pt_br": "Eu, Daniel Blake",
+   "releases": [
+    {
+     "title": "I.Daniel.Blake.2017.BluRay.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:834c66cfde485a3bbe3b9b29b3294c374a60a647&dn=I.Daniel.Blake.2017.BluRay.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 972029952,
+     "seeders": 1,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    },
+    {
+     "title": "I.Daniel.Blake.2017.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:3be31ba35f08bdcc5d28524cd70a76d84debceb7&dn=I.Daniel.Blake.2017.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    },
+    {
+     "title": "I.Daniel.Blake.2017.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:1e2ba4b480ab111e32f88cbc2c26baaea6a71748&dn=I.Daniel.Blake.2017.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1943472701,
+     "seeders": 1,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
+  },
+  "9023": {
+   "tmdb_id": 9023,
+   "type": "movie",
+   "title_pt_br": "Spirit: O Corcel Indomável",
+   "releases": [
+    {
+     "title": "Spirit.Stallion.Of.The.Cimarron.2002.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:98b20d1eeba01c509c476f8231c43e01557b1d13&dn=Spirit.Stallion.Of.The.Cimarron.2002.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1395864371,
+     "seeders": 6,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 6,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 59.1
+    },
+    {
+     "title": "Spirit.Stallion.Of.The.Cimarron.2002.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:8c51f40cc0fa665fddb7063a2516bbb2a9045a7f&dn=Spirit.Stallion.Of.The.Cimarron.2002.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 616562688,
+     "seeders": 5,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 5,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.5
+    },
+    {
+     "title": "Spirit.Stallion.Of.The.Cimarron.2002.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:73baedf5b89ead734bed2760d9ab13ebc9eaa00a&dn=Spirit.Stallion.Of.The.Cimarron.2002.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1997159792,
+     "seeders": 1,
+     "added_at": "2026-12-16T16:44:41Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 43
+  "prowlarr_tmdb_page": 44
  }
 }
