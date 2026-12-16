@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T22:46:04Z",
- "total_titles": 174,
+ "generated_at": "2026-12-16T23:49:39Z",
+ "total_titles": 179,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 81.7,
+     "score": 81.3,
      "seeders": 302,
      "last_seen_seeders": 302
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.7,
+     "score": 84.0,
      "seeders": 438,
      "last_seen_seeders": 438
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.3,
+     "score": 72.2,
      "seeders": 85,
      "last_seen_seeders": 85
     }
@@ -6434,9 +6434,212 @@
      "score": 40.5
     }
    ]
+  },
+  "218": {
+   "tmdb_id": 218,
+   "type": "movie",
+   "title_pt_br": "O Exterminador do Futuro",
+   "releases": [
+    {
+     "title": "The.Terminator.1984.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:98d42994283db329f2aa9c53152083bed2dbeb1b&dn=The.Terminator.1984.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 11918534246,
+     "seeders": 1,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    },
+    {
+     "title": "The.Terminator.1984.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:6b4c78ef0bab5b479bbb57c3f812e51e1217be8a&dn=The.Terminator.1984.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2469606195,
+     "seeders": 2,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 2,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 52.9
+    }
+   ]
+  },
+  "9800": {
+   "tmdb_id": 9800,
+   "type": "movie",
+   "title_pt_br": "Filadélfia",
+   "releases": [
+    {
+     "title": "Philadelphia.1993.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b2bfbb6a1ed5261331a5bee2fe3ba80f9f492873&dn=Philadelphia.1993.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2791728742,
+     "seeders": 1,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    },
+    {
+     "title": "Philadelphia.1993.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:d8cb50005770f1de97bccf6fa920cdce253d8051&dn=Philadelphia.1993.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1857573355,
+     "seeders": 1,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 42.5
+    }
+   ]
+  },
+  "666277": {
+   "tmdb_id": 666277,
+   "type": "movie",
+   "title_pt_br": "Vidas Passadas",
+   "releases": [
+    {
+     "title": "Past.Lives.2023.WEBRip.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:e9f5760cd26e186d2772b29809407e44a64298be&dn=Past.Lives.2023.WEBRip.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1503238553,
+     "seeders": 313,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 313,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 93.6
+    },
+    {
+     "title": "Past.Lives.2023.WEB-DL.1080p.x264 [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:5f7c480291d7ed09f533eade8ea6f437a0ac5cc2&dn=Past.Lives.2023.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2909840343,
+     "seeders": 22,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 22,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 77.7
+    },
+    {
+     "title": "Past.Lives.2023.WEBRip.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:7372a54e3bbe868e823f2a0d87117c12c9b12614&dn=Past.Lives.2023.WEBRip.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 835715072,
+     "seeders": 20,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 20,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 66.5
+    },
+    {
+     "title": "Past.Lives.2023.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:84ea4414212b2117f703026cd490993b22c488b8&dn=Past.Lives.2023.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 10136122818,
+     "seeders": 16,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 16,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 65.5
+    }
+   ]
+  },
+  "20126": {
+   "tmdb_id": 20126,
+   "type": "movie",
+   "title_pt_br": "Prelúdio para Matar",
+   "releases": [
+    {
+     "title": "Profondo.Rosso.1975.1080P [Eng]",
+     "magnet": "magnet:?xt=urn:btih:3a1871e396bfd90cb6f5aa2ebddf84f3f822140d&dn=Profondo.Rosso.1975.1080P%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 5862630359,
+     "seeders": 1,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "en",
+     "dual_audio": false,
+     "score": 35.0
+    }
+   ]
+  },
+  "1277988": {
+   "tmdb_id": 1277988,
+   "type": "movie",
+   "title_pt_br": "Caramelo",
+   "releases": [
+    {
+     "title": "Caramelo.2025.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:71c0c4eca33e404ea39a6601d24e0b17ddc883a6&dn=Caramelo.2025.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2007897210,
+     "seeders": 21,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 21,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 67.4
+    },
+    {
+     "title": "Caramelo.2025.WEB-DL.1080p.x264 [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:47729d878e148caebcfad2d218cc065de9439518&dn=Caramelo.2025.WEB-DL.1080p.x264%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2093796556,
+     "seeders": 3,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 65.0
+    },
+    {
+     "title": "Caramelo.2025.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:aeabb73f088f4bf3ef309417fde0bde9e4a86dbd&dn=Caramelo.2025.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 967835648,
+     "seeders": 7,
+     "added_at": "2026-12-16T23:49:39Z",
+     "last_seen_seeders": 7,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 52.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 44
+  "prowlarr_tmdb_page": 45
  }
 }
