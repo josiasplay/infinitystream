@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T12:03:48Z",
- "total_titles": 200,
+ "generated_at": "2026-12-18T17:33:27Z",
+ "total_titles": 206,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.4,
+     "score": 84.3,
      "seeders": 458,
      "last_seen_seeders": 458
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.7,
+     "score": 72.5,
      "seeders": 89,
      "last_seen_seeders": 89
     }
@@ -7381,9 +7381,191 @@
      "score": 40.5
     }
    ]
+  },
+  "886396": {
+   "tmdb_id": 886396,
+   "type": "movie",
+   "title_pt_br": "Batman e Superman: Batalha dos Super Filhos",
+   "releases": [
+    {
+     "title": "Batman.And.Superman.Battle.Of.The.Super.Sons.2023.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:254c466ac78093d1beb4bf59b4754fec8993e1e4&dn=Batman.And.Superman.Battle.Of.The.Super.Sons.2023.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2437393940,
+     "seeders": 3,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 65.0
+    },
+    {
+     "title": "Batman.And.Superman.Battle.Of.The.Super.Sons.2022.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:73fbf2ee66e4af24662ed0da3831ae8aeb68ab81&dn=Batman.And.Superman.Battle.Of.The.Super.Sons.2022.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1846835937,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    }
+   ]
+  },
+  "573171": {
+   "tmdb_id": 573171,
+   "type": "movie",
+   "title_pt_br": "Viagem Gelada: O Resgate do Urso Polar",
+   "releases": [
+    {
+     "title": "Huevitos.Congelados.2022.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:51dd295f1a5b6b54cfa6b1192f00b4432fbfa757&dn=Huevitos.Congelados.2022.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2576980377,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    }
+   ]
+  },
+  "247": {
+   "tmdb_id": 247,
+   "type": "movie",
+   "title_pt_br": "O Grande Golpe",
+   "releases": [
+    {
+     "title": "The.Killing.1956.WEB-DL [Eng]",
+     "magnet": "magnet:?xt=urn:btih:7f4b407732bd22ffc6a482539b99d31d2f07df63&dn=The.Killing.1956.WEB-DL%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1406601789,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 25.5
+    }
+   ]
+  },
+  "728118": {
+   "tmdb_id": 728118,
+   "type": "movie",
+   "title_pt_br": "Quo Vadis, Aida?",
+   "releases": [
+    {
+     "title": "Quo.Vadis.Aida.2021.BDRip.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:faec244c71048b0696d4cf5a208df5da15ed67f5&dn=Quo.Vadis.Aida.2021.BDRip.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    },
+    {
+     "title": "Quo.Vadis.Aida.2021.WEBRip.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:73597f2fad09e5a43b6f3422891eeef4ebb2972e&dn=Quo.Vadis.Aida.2021.WEBRip.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1868310773,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 57.0
+    },
+    {
+     "title": "Quo.Vadis.Aida.2021.WEB-DL.1080p.x264.AC3 [Eng]",
+     "magnet": "magnet:?xt=urn:btih:0fa12f1860ee2f2252277049c68cb1583d6c2347&dn=Quo.Vadis.Aida.2021.WEB-DL.1080p.x264.AC3%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2899102924,
+     "seeders": 2,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 2,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 47.9
+    }
+   ]
+  },
+  "1426776": {
+   "tmdb_id": 1426776,
+   "type": "movie",
+   "title_pt_br": "Até a Última Gota",
+   "releases": [
+    {
+     "title": "Straw.2025.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:fb1c9abdcf5af8b4d8ed48197da831990d95f45d&dn=Straw.2025.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2748779069,
+     "seeders": 11,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 11,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 73.0
+    }
+   ]
+  },
+  "227932": {
+   "tmdb_id": 227932,
+   "type": "movie",
+   "title_pt_br": "Minha Mãe é uma Peça 2: O Filme",
+   "releases": [
+    {
+     "title": "Minha.Mae.E.Uma.Peca.2.O.Filme.2017.BluRay.1080p.x264 [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:69e9af8512d303e43dd3895e200080878428c053&dn=Minha.Mae.E.Uma.Peca.2.O.Filme.2017.BluRay.1080p.x264%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1707249500,
+     "seeders": 4,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 4,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 68.6
+    },
+    {
+     "title": "Minha.Mae.E.Uma.Peca.2.O.Filme.2017.BluRay.720p.x264 [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:055bd38178abbd4cc3efcf3fd2be84fdac580aea&dn=Minha.Mae.E.Uma.Peca.2.O.Filme.2017.BluRay.720p.x264%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1546188226,
+     "seeders": 1,
+     "added_at": "2026-12-18T17:33:27Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "x264",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 50
+  "prowlarr_tmdb_page": 1
  }
 }
