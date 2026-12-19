@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T19:15:58Z",
- "total_titles": 214,
+ "generated_at": "2026-12-19T20:56:32Z",
+ "total_titles": 217,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.3,
+     "score": 82.2,
      "seeders": 343,
      "last_seen_seeders": 343
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.6,
+     "score": 84.5,
      "seeders": 469,
      "last_seen_seeders": 469
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 71.9,
+     "score": 72.0,
      "seeders": 83,
      "last_seen_seeders": 83
     }
@@ -748,15 +748,15 @@
      "title": "Contraataque.2025.WEB-DL.1080p.x264 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:2981ca3adf764d3278748a3b40c1513fae1a7c72&dn=Contraataque.2025.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2093796556,
-     "seeders": 3,
+     "seeders": 5,
      "added_at": "2026-11-24T03:51:07Z",
-     "last_seen_seeders": 3,
+     "last_seen_seeders": 5,
      "quality": "1080p",
      "codec": "x264",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 60.0
+     "score": 68.0
     }
    ]
   },
@@ -790,48 +790,20 @@
      "title": "The.Matrix.1999.BLURAY.4k [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:96fdc513d5551feb50b955e542ad3a9acd37f361&dn=The.Matrix.1999.BLURAY.4k%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 32212254720,
-     "seeders": 12,
+     "seeders": 11,
      "added_at": "2026-11-24T03:51:07Z",
-     "last_seen_seeders": 12,
+     "last_seen_seeders": 11,
      "quality": "4K",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 78.9
-    },
-    {
-     "title": "Filme.Matrix.1999.BDRip.bluray.720p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:51ca3ba90f04bf50394e9eb7e448ceea214d5ad6&dn=Filme.Matrix.1999.BDRip.bluray.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 834666496,
-     "seeders": 10,
-     "added_at": "2026-11-24T03:51:07Z",
-     "last_seen_seeders": 10,
-     "quality": "720p",
-     "codec": "Unknown",
-     "source": "BluRay",
-     "language": "pt-BR",
-     "dual_audio": false,
-     "score": 67.5
-    },
-    {
-     "title": "Filme.Matrix.1999.Bluray.1080p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:8cc4fdc2c777d1464d9043397309f45859b9297b&dn=Filme.Matrix.1999.Bluray.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 2179695902,
-     "seeders": 4,
-     "added_at": "2026-11-24T03:51:07Z",
-     "last_seen_seeders": 4,
-     "quality": "1080p",
-     "codec": "Unknown",
-     "source": "BluRay",
-     "language": "pt-BR",
-     "dual_audio": false,
-     "score": 67.0
+     "score": 81.0
     },
     {
      "title": "The.Matrix.Open.Matte.1999.WEB-DL.1080p.AC3 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:76949e573ff48aa138f1e06541f3482bb49359c2&dn=The.Matrix.Open.Matte.1999.WEB-DL.1080p.AC3%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 2684354560,
+     "size": 333,
      "seeders": 8,
      "added_at": "2026-11-24T03:51:07Z",
      "last_seen_seeders": 8,
@@ -840,15 +812,43 @@
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 66.6
+     "score": 70.9
+    },
+    {
+     "title": "Filme.Matrix.1999.Bluray.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:8cc4fdc2c777d1464d9043397309f45859b9297b&dn=Filme.Matrix.1999.Bluray.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2179695902,
+     "seeders": 3,
+     "added_at": "2026-11-24T03:51:07Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 67.0
+    },
+    {
+     "title": "Filme.Matrix.1999.BDRip.bluray.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:51ca3ba90f04bf50394e9eb7e448ceea214d5ad6&dn=Filme.Matrix.1999.BDRip.bluray.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 834666496,
+     "seeders": 9,
+     "added_at": "2026-11-24T03:51:07Z",
+     "last_seen_seeders": 9,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 66.2
     },
     {
      "title": "The.Matrix.1999.WEB-DL.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:26fa43a4ccca61d8f7cf96a106d7fe1801aed9c2&dn=The.Matrix.1999.WEB-DL.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2834678415,
-     "seeders": 4,
+     "seeders": 1,
      "added_at": "2026-11-24T03:51:07Z",
-     "last_seen_seeders": 4,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "WEB-DL",
@@ -7816,9 +7816,72 @@
      "score": 60.0
     }
    ]
+  },
+  "599": {
+   "tmdb_id": 599,
+   "type": "movie",
+   "title_pt_br": "Crepúsculo dos Deuses",
+   "releases": [
+    {
+     "title": "Sunset.Boulevard.1950.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:8e29adae87e863cb4a70df40c6497c80e3fe1801&dn=Sunset.Boulevard.1950.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1964947537,
+     "seeders": 1,
+     "added_at": "2026-12-19T20:56:32Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    }
+   ]
+  },
+  "791523": {
+   "tmdb_id": 791523,
+   "type": "movie",
+   "title_pt_br": "O Bosque Selvagem",
+   "releases": [
+    {
+     "title": "Wildwood.2026.WEBRip.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:f597867c8f5eb5b470b1d1ebf801487413501b62&dn=Wildwood.2026.WEBRip.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3865470566,
+     "seeders": 136,
+     "added_at": "2026-12-19T20:56:32Z",
+     "last_seen_seeders": 136,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 87.6
+    }
+   ]
+  },
+  "1317149": {
+   "tmdb_id": 1317149,
+   "type": "movie",
+   "title_pt_br": "É Mais Forte do que Eu",
+   "releases": [
+    {
+     "title": "I.Swear.2025.WEBRip.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:ca6cdbdf9b5dd7f4ca7417feb1aaa7007362044e&dn=I.Swear.2025.WEBRip.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2501818449,
+     "seeders": 1,
+     "added_at": "2026-12-19T20:56:32Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 57.0
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 5
+  "prowlarr_tmdb_page": 6
  }
 }
