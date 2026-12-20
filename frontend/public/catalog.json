@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T20:56:32Z",
- "total_titles": 217,
+ "generated_at": "2026-12-20T03:38:26Z",
+ "total_titles": 219,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -867,44 +867,44 @@
      "title": "Avengers.Infinity.War.2018.WEB-DL.1080p.x264 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:f3fae4ac77af6c02ce7703e4ec5558f6b979b9f5&dn=Avengers.Infinity.War.2018.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 3221225472,
-     "seeders": 47,
+     "seeders": 41,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 47,
+     "last_seen_seeders": 41,
      "quality": "1080p",
      "codec": "x264",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 79.3
+     "score": 82.0
     },
     {
      "title": "Avengers.Infinity.War.2018.BluRay.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:dd13bb1d88185ea862bcb7473455723fd2564aa1&dn=Avengers.Infinity.War.2018.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 12884901888,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 64.9,
+     "score": 62.0,
      "zero_seeders_since": "2026-12-18T21:38:39Z"
     },
     {
      "title": "Avengers.Infinity.War.2018.BluRay.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:22c0c86dd1630a2eae2f0feeee29568e8aa714b1&dn=Avengers.Infinity.War.2018.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2362232012,
-     "seeders": 2,
+     "seeders": 3,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 2,
+     "last_seen_seeders": 3,
      "quality": "720p",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 61.1
+     "score": 59.5
     }
    ]
   },
@@ -917,37 +917,37 @@
      "title": "Avengers.Endgame.Encore.2019.WEB-DL.2160p.x265 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:7684018a3a6498ba0b69f1b7017b27de1c2f9c29&dn=Avengers.Endgame.Encore.2019.WEB-DL.2160p.x265%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 20293720473,
-     "seeders": 128,
+     "seeders": 131,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 128,
+     "last_seen_seeders": 131,
      "quality": "4K",
      "codec": "x265",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 96.8
+     "score": 96.3
     },
     {
      "title": "Avengers.Endgame.Encore.2019.WEB-DL.1080p.x264 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:0b32cfcea0439e696fa884f83b9ae8a7ff1156c9&dn=Avengers.Endgame.Encore.2019.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 4831838208,
-     "seeders": 115,
+     "seeders": 94,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 115,
+     "last_seen_seeders": 94,
      "quality": "1080p",
      "codec": "x264",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 93.2
+     "score": 87.9
     },
     {
      "title": "Avengers.Endgame.2019.BluRay.1080p.x264 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:21ba94a89bdb278af24f365180301cf684646dcf&dn=Avengers.Endgame.2019.BluRay.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 3435973836,
-     "seeders": 19,
+     "seeders": 16,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 19,
+     "last_seen_seeders": 16,
      "quality": "1080p",
      "codec": "x264",
      "source": "BluRay",
@@ -956,12 +956,12 @@
      "score": 77.5
     },
     {
-     "title": "Avengers.Endgame.2019.BluRay.720p [Brazilian]",
-     "magnet": "magnet:?xt=urn:btih:083992495565e8b8f841e1aaea1cbf07bea036cc&dn=Avengers.Endgame.2019.BluRay.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 2265595248,
-     "seeders": 5,
+     "title": "Avengers.Endgame.2019.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:083992495565e8b8f841e1aaea1cbf07bea036cc&dn=Avengers.Endgame.2019.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 6,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 5,
+     "last_seen_seeders": 6,
      "quality": "720p",
      "codec": "Unknown",
      "source": "BluRay",
@@ -976,6 +976,20 @@
    "type": "movie",
    "title_pt_br": "Clouds",
    "releases": [
+    {
+     "title": "Clouds.2020.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:073a9a00d75c31bfedd6e8e878791628631ece53&dn=Clouds.2020.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2695091978,
+     "seeders": 1,
+     "added_at": "2026-12-20T03:38:26Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.0
+    },
     {
      "title": "Beyond.The.Clouds.2019.1080p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:0654d2b7b0b076679ec468f8a4008614e2acbc0c&dn=Beyond.The.Clouds.2019.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
@@ -994,24 +1008,38 @@
      "title": "Beyond.The.Clouds.2019.720p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:4876c3c51510dcd918ff10d35f80d4906fb05428&dn=Beyond.The.Clouds.2019.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1105954078,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 45.4,
+     "score": 42.5,
      "zero_seeders_since": "2026-12-19T03:51:54Z"
+    },
+    {
+     "title": "Clouds.2020.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ca7b7eeecac3f0525f681d3ccaabdf56081ca572&dn=Clouds.2020.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-20T03:38:26Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
     },
     {
      "title": "Clouds.2020.WEBRip.720p [Eng]",
      "magnet": "magnet:?xt=urn:btih:c7cf7d61a7a224047653e12665cca6a45a579bb7&dn=Clouds.2020.WEBRip.720p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 4080218931,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-24T17:00:08Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "WEBRip",
@@ -7879,9 +7907,51 @@
      "score": 57.0
     }
    ]
+  },
+  "901": {
+   "tmdb_id": 901,
+   "type": "movie",
+   "title_pt_br": "Luzes da Cidade",
+   "releases": [
+    {
+     "title": "City.Lights.1931.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:51cd653ce9c2c7f4cfbb564138b3e2fa5d242b86&dn=City.Lights.1931.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1524713390,
+     "seeders": 1,
+     "added_at": "2026-12-20T03:38:26Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 50.0
+    }
+   ]
+  },
+  "1244492": {
+   "tmdb_id": 1244492,
+   "type": "movie",
+   "title_pt_br": "Look Back",
+   "releases": [
+    {
+     "title": "Look.Back.2024.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:0619e8ac0306c24b74767676337e1e8d53532613&dn=Look.Back.2024.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1921997864,
+     "seeders": 2,
+     "added_at": "2026-12-20T03:38:26Z",
+     "last_seen_seeders": 2,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.9
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 6
+  "prowlarr_tmdb_page": 7
  }
 }
