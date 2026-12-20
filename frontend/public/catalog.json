@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T09:40:12Z",
- "total_titles": 219,
+ "generated_at": "2026-12-20T11:41:47Z",
+ "total_titles": 221,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.2,
+     "score": 82.0,
      "seeders": 331,
      "last_seen_seeders": 331
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.5,
+     "score": 84.6,
      "seeders": 477,
      "last_seen_seeders": 477
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.0,
+     "score": 72.1,
      "seeders": 84,
      "last_seen_seeders": 84
     }
@@ -1163,9 +1163,9 @@
      "title": "Life.In.A.Year.2020.720p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:f7ddbccf503541f39bfb7871cb2445a18776a120&dn=Life.In.A.Year.2020.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1170378588,
-     "seeders": 5,
+     "seeders": 1,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 5,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
@@ -1181,46 +1181,60 @@
    "title_pt_br": "Gato de Botas 2: O Último Pedido",
    "releases": [
     {
-     "title": "Puss.In.Boots.The.Last.Wish.2022.BluRay.1080p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:4591ae7fcb08294c656305636c49aeda2e83adea&dn=Puss.In.Boots.The.Last.Wish.2022.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 4627827261,
-     "seeders": 12,
-     "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 12,
-     "quality": "1080p",
-     "codec": "Unknown",
-     "source": "BluRay",
-     "language": "pt-BR",
-     "dual_audio": false,
-     "score": 85.4
-    },
-    {
      "title": "Puss.In.Boots.The.Last.Wish.2022.WEB-DL.2160p.HDR.x265 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:f3b81d8739b1c91b89a862cc648e5c55903101ef&dn=Puss.In.Boots.The.Last.Wish.2022.WEB-DL.2160p.HDR.x265%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 19273665740,
-     "seeders": 8,
+     "seeders": 10,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 8,
+     "last_seen_seeders": 10,
      "quality": "4K",
      "codec": "x265",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 77.7
+     "score": 78.3
+    },
+    {
+     "title": "Puss.In.Boots.The.Last.Wish.2022.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4591ae7fcb08294c656305636c49aeda2e83adea&dn=Puss.In.Boots.The.Last.Wish.2022.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4627827261,
+     "seeders": 16,
+     "added_at": "2026-11-25T01:57:41Z",
+     "last_seen_seeders": 16,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 77.5
     },
     {
      "title": "Puss.In.Boots.The.Last.Wish.2022.WEB-DL.1080p.x265 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:95aa315bccd3d7d57ff49ef43588a5c7d612eabe&dn=Puss.In.Boots.The.Last.Wish.2022.WEB-DL.1080p.x265%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2287070085,
-     "seeders": 6,
+     "seeders": 8,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 6,
+     "last_seen_seeders": 8,
      "quality": "1080p",
      "codec": "x265",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 75.0
+     "score": 70.9
+    },
+    {
+     "title": "Puss.In.Boots.The.Last.Wish.2022.WEBRip.720p.Atmos",
+     "magnet": "magnet:?xt=urn:btih:1175d60d8b0e9fe4000eea27443a92962d9c35c2&dn=Puss.In.Boots.The.Last.Wish.2022.WEBRip.720p.Atmos&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3532610600,
+     "seeders": 1,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 34.5
     }
    ]
   },
@@ -1233,9 +1247,9 @@
      "title": "Inglourious.Basterds.2009.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:d76f47557a4c43c2edb3ed75cbdd50bff503986c&dn=Inglourious.Basterds.2009.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2115271393,
-     "seeders": 6,
+     "seeders": 18,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 6,
+     "last_seen_seeders": 18,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "Unknown",
@@ -1247,9 +1261,9 @@
      "title": "Inglourious.Basterds.2009.WEB-DL [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:f8c83ec0c77b4815b2cd40277b5340daaedee56a&dn=Inglourious.Basterds.2009.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1148903751,
-     "seeders": 10,
+     "seeders": 15,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 10,
+     "last_seen_seeders": 15,
      "quality": "SD",
      "codec": "Unknown",
      "source": "WEB-DL",
@@ -1268,29 +1282,29 @@
      "title": "The.Prestige.2006.BluRay.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:fb65bff771114c4f5315a82d0328a1055cb61eaf&dn=The.Prestige.2006.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2426656522,
-     "seeders": 6,
+     "seeders": 7,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 6,
+     "last_seen_seeders": 7,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 82.5
+     "score": 72.0
     },
     {
      "title": "The.Prestige.2006.WEB-DL [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:4c8dde3ab967e534d472c60e52b7819c1bd4331b&dn=The.Prestige.2006.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1546188226,
-     "seeders": 4,
+     "seeders": 3,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 4,
+     "last_seen_seeders": 3,
      "quality": "SD",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 54.0
+     "score": 45.5
     }
    ]
   },
@@ -1303,52 +1317,52 @@
      "title": "Klaus.2019.WEB-DL.Hd.1080p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:f64cc09e1e440a14341a90b4f245b8c82d211d64&dn=Klaus.2019.WEB-DL.Hd.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2995739688,
-     "seeders": 3,
+     "seeders": 2,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 3,
+     "last_seen_seeders": 2,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 69.1
+     "score": 62.9
     },
     {
      "title": "Klaus.2019.WEB-DL.Hd.720p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:d3807d377a8bfe9714439d407fe79b9d8a6c7ec6&dn=Klaus.2019.WEB-DL.Hd.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1889785610,
-     "seeders": 0,
+     "seeders": 2,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 2,
      "quality": "720p",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 57.5,
+     "score": 55.4,
      "zero_seeders_since": "2026-12-20T09:37:53Z"
     },
     {
      "title": "Klaus.2019.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:800605ba5c956d03b9948097a664ffaabdc22e1c&dn=Klaus.2019.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2899102924,
-     "seeders": 1,
+     "seeders": 2,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 1,
+     "last_seen_seeders": 2,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 55.0
+     "score": 52.9
     },
     {
      "title": "Klaus.2019.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:56f17000ae593230f18fb154ec402e7c691f3638&dn=Klaus.2019.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1825361100,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
@@ -1368,15 +1382,29 @@
      "title": "Five.Feet.Apart.2019.WEB-DL.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:7cdbbdb61201dc86c9160812ae3ef1904fc96163&dn=Five.Feet.Apart.2019.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2727304232,
-     "seeders": 8,
+     "seeders": 11,
      "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 8,
+     "last_seen_seeders": 11,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 71.7
+     "score": 73.0
+    },
+    {
+     "title": "Five.Feet.Apart.2019.Hd.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:62b6b6af423ffd579d12249bc3ee67e1cbd67f16&dn=Five.Feet.Apart.2019.Hd.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2383706849,
+     "seeders": 3,
+     "added_at": "2026-11-25T01:57:41Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 55.0
     },
     {
      "title": "Five.Feet.Apart.2019.Hd.720p [Brazilian] [Eng]",
@@ -1390,21 +1418,7 @@
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 58.0
-    },
-    {
-     "title": "Five.Feet.Apart.2019.Hd.1080p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:62b6b6af423ffd579d12249bc3ee67e1cbd67f16&dn=Five.Feet.Apart.2019.Hd.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 2684354560,
-     "seeders": 2,
-     "added_at": "2026-11-25T01:57:41Z",
-     "last_seen_seeders": 2,
-     "quality": "1080p",
-     "codec": "Unknown",
-     "source": "Unknown",
-     "language": "pt-BR",
-     "dual_audio": false,
-     "score": 56.6
+     "score": 47.5
     }
    ]
   },
@@ -7963,9 +7977,107 @@
      "score": 62.9
     }
    ]
+  },
+  "354912": {
+   "tmdb_id": 354912,
+   "type": "movie",
+   "title_pt_br": "Viva: A Vida é Uma Festa",
+   "releases": [
+    {
+     "title": "Coco.2017.4K [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:e148976e09e360a549bfc9512b4e1b5589c37c9a&dn=Coco.2017.4K%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 10468982784,
+     "seeders": 16,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 16,
+     "quality": "4K",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 71.5
+    },
+    {
+     "title": "Coco.2017.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:69c68d516348be7ed355437e1680cea191baeddd&dn=Coco.2017.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2083059138,
+     "seeders": 12,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 12,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 63.5
+    },
+    {
+     "title": "Coco.2017.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:d74d91b7d55f5cffa7a6ee2f4427f627eb566824&dn=Coco.2017.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1181116006,
+     "seeders": 10,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 10,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.8
+    },
+    {
+     "title": "Coco.2018.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:f79fca6a60b47244434e57806b8ad9ffcca3be2c&dn=Coco.2018.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 900684840,
+     "seeders": 1,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    },
+    {
+     "title": "Coco.2017.WEB-DL [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4f23e19400a0b7179d1691401118dd3bf35b67bc&dn=Coco.2017.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2254857830,
+     "seeders": 1,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
+  },
+  "11": {
+   "tmdb_id": 11,
+   "type": "movie",
+   "title_pt_br": "Guerra nas Estrelas",
+   "releases": [
+    {
+     "title": "Star.Wars.The.Complete.Saga.1977.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:3c4abd102376196ddeb68c708f0610cd489e7e97&dn=Star.Wars.The.Complete.Saga.1977.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 14495514624,
+     "seeders": 8,
+     "added_at": "2026-12-20T11:41:47Z",
+     "last_seen_seeders": 8,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 60.9
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 7
+  "prowlarr_tmdb_page": 8
  }
 }
