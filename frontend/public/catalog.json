@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:29:19Z",
+ "generated_at": "2026-12-20T21:07:47Z",
  "total_titles": 222,
  "titles": {
   "45745": {
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.0,
+     "score": 81.3,
      "seeders": 301,
      "last_seen_seeders": 301
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 84.6,
+     "score": 84.7,
      "seeders": 483,
      "last_seen_seeders": 483
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.1,
+     "score": 71.8,
      "seeders": 80,
      "last_seen_seeders": 80
     }
@@ -1514,18 +1514,46 @@
    "title_pt_br": "Taylor Swift: Reputation Stadium Tour",
    "releases": [
     {
-     "title": "Show.Taylor.Swift.Reputation.Stadium.Tour.2018.WEBRip.1080p [Eng]",
-     "magnet": "magnet:?xt=urn:btih:e4bf8b8857871afcdf6bcc42e70a575d64eeaa94&dn=Show.Taylor.Swift.Reputation.Stadium.Tour.2018.WEBRip.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "title": "Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:e4bf8b8857871afcdf6bcc42e70a575d64eeaa94&dn=Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 7408818585,
-     "seeders": 3,
+     "seeders": 1,
      "added_at": "2026-11-25T16:48:59Z",
-     "last_seen_seeders": 3,
+     "last_seen_seeders": 1,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "WEBRip",
      "language": "en",
      "dual_audio": false,
      "score": 42.0
+    },
+    {
+     "title": "Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip.720p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:3a794b0f89b68889675f96693a47a03b15f68ea9&dn=Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip.720p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3972844748,
+     "seeders": 1,
+     "added_at": "2026-12-20T21:07:47Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 34.5
+    },
+    {
+     "title": "Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip [Eng]",
+     "magnet": "magnet:?xt=urn:btih:56e7db400cdf1b898f7b0765d71f22478a07dd08&dn=Taylor.Swift.Reputation.Stadium.Tour.2019.WEBRip%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1181116006,
+     "seeders": 1,
+     "added_at": "2026-12-20T21:07:47Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 22.5
     }
    ]
   },
@@ -1634,12 +1662,12 @@
    "title_pt_br": "Laranja Mecânica",
    "releases": [
     {
-     "title": "A.Clockwork.Orange.1971.BLURAY.BRRip.1080p.x264 [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:4b94d6b8616ba0d65912a439a9118458f47e8c46&dn=A.Clockwork.Orange.1971.BLURAY.BRRip.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "title": "A.Clockwork.Orange.1971.BRRip.1080p.x264 [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4b94d6b8616ba0d65912a439a9118458f47e8c46&dn=A.Clockwork.Orange.1971.BRRip.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 5046586572,
-     "seeders": 5,
+     "seeders": 3,
      "added_at": "2026-11-26T01:35:01Z",
-     "last_seen_seeders": 5,
+     "last_seen_seeders": 3,
      "quality": "1080p",
      "codec": "x264",
      "source": "BluRay",
@@ -8106,6 +8134,6 @@
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 9
+  "prowlarr_tmdb_page": 10
  }
 }
