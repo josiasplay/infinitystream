@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T21:00:02Z",
- "total_titles": 228,
+ "generated_at": "2026-12-22T22:48:10Z",
+ "total_titles": 229,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.1,
+     "score": 73.0,
      "seeders": 95,
      "last_seen_seeders": 95
     }
@@ -2583,43 +2583,57 @@
      "title": "Hidden.Figures.2016.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:d4db22e842dc703a89b168c9bad5d28fedd36938&dn=Hidden.Figures.2016.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2877628088,
-     "seeders": 57,
+     "seeders": 63,
      "added_at": "2026-11-28T15:03:51Z",
-     "last_seen_seeders": 57,
+     "last_seen_seeders": 63,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 75.4
+     "score": 75.1
     },
     {
      "title": "Hidden.Figures.2017.720p [Brazilian]",
      "magnet": "magnet:?xt=urn:btih:083969d4f8f2feed56fa5c732d86877900ca582d&dn=Hidden.Figures.2017.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2512555868,
-     "seeders": 24,
+     "seeders": 31,
      "added_at": "2026-11-28T15:03:51Z",
-     "last_seen_seeders": 24,
+     "last_seen_seeders": 31,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 62.8
+     "score": 62.6
+    },
+    {
+     "title": "Hidden.Figures.2017.BluRay.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4e18be00fc51ac336dab7d6b9b2b022531ef358c&dn=Hidden.Figures.2017.BluRay.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2630667468,
+     "seeders": 2,
+     "added_at": "2026-12-22T22:48:10Z",
+     "last_seen_seeders": 2,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 49.9
     },
     {
      "title": "Hidden.Figures.2017.WEB-DL [Eng]",
      "magnet": "magnet:?xt=urn:btih:5c373c4818ce2b1bfc6f77a3646d6712cc1dedc4&dn=Hidden.Figures.2017.WEB-DL%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 852492288,
-     "seeders": 19,
+     "seeders": 17,
      "added_at": "2026-11-28T15:03:51Z",
-     "last_seen_seeders": 19,
+     "last_seen_seeders": 17,
      "quality": "SD",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "en",
      "dual_audio": false,
-     "score": 43.5
+     "score": 41.4
     }
    ]
   },
@@ -2653,29 +2667,29 @@
      "title": "Pride.Prejudice.2005.Bluray.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:c6b5f87a19dadd3c75eb2745816e41f7ac9fa0c3&dn=Pride.Prejudice.2005.Bluray.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 948961280,
-     "seeders": 46,
+     "seeders": 30,
      "added_at": "2026-11-28T15:03:51Z",
-     "last_seen_seeders": 46,
+     "last_seen_seeders": 30,
      "quality": "720p",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 72.8
+     "score": 74.3
     },
     {
      "title": "Pride.Prejudice.2005.WEB-DL [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:dcc90e946e55b1dda54bd3b9c0644eb2b626d88a&dn=Pride.Prejudice.2005.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 735051776,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-28T15:03:51Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "SD",
      "codec": "Unknown",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 43.4,
+     "score": 40.5,
      "zero_seeders_since": "2026-12-21T10:59:57Z"
     }
    ]
@@ -8356,9 +8370,44 @@
      "score": 76.3
     }
    ]
+  },
+  "1377237": {
+   "tmdb_id": 1377237,
+   "type": "movie",
+   "title_pt_br": "Três Horas Para Viver",
+   "releases": [
+    {
+     "title": "Runner.2026.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:6051385aec12d80193c8ca3e63846d0edb430385&dn=Runner.2026.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2405181685,
+     "seeders": 516,
+     "added_at": "2026-12-22T22:48:10Z",
+     "last_seen_seeders": 516,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 100.2
+    },
+    {
+     "title": "Runner.2026.WEBRip.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b38b41394f14176417bc5bb19ad49bc29ed7365d&dn=Runner.2026.WEBRip.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2888365506,
+     "seeders": 139,
+     "added_at": "2026-12-22T22:48:10Z",
+     "last_seen_seeders": 139,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 87.7
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 14
+  "prowlarr_tmdb_page": 15
  }
 }
