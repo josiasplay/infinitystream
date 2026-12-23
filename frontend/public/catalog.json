@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:40:44Z",
- "total_titles": 232,
+ "generated_at": "2026-12-23T13:08:16Z",
+ "total_titles": 233,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.1,
+     "score": 82.5,
      "seeders": 355,
      "last_seen_seeders": 355
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 73.0,
+     "score": 73.6,
      "seeders": 103,
      "last_seen_seeders": 103
     }
@@ -2896,23 +2896,23 @@
      "title": "Ford.V.Ferrari.2020.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:c7d9ff634e44db861e13c0cc0a750ff6f7519939&dn=Ford.V.Ferrari.2020.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 12884901888,
-     "seeders": 8,
+     "seeders": 11,
      "added_at": "2026-11-29T05:33:33Z",
-     "last_seen_seeders": 8,
+     "last_seen_seeders": 11,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 64.6
+     "score": 63.0
     },
     {
      "title": "Ford.V.Ferrari.2020.WEBRip.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:49f9f19d2ebf8926afabb0bac172c56267f0cee6&dn=Ford.V.Ferrari.2020.WEBRip.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 3543348019,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-29T05:33:33Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "WEBRip",
@@ -2925,9 +2925,9 @@
      "title": "Ford.V.Ferrari.2019.WEB-DL.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:e28614ad81c8be9175e46e91558cfd24fab9acd9&dn=Ford.V.Ferrari.2019.WEB-DL.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1975684956,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-11-29T05:33:33Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "WEB-DL",
@@ -2940,15 +2940,15 @@
      "title": "Ford.V.Ferrari.2020.720p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:c5c7f33c9b10eca79c4c1c36fb4cba968981d09e&dn=Ford.V.Ferrari.2020.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1932735283,
-     "seeders": 2,
+     "seeders": 5,
      "added_at": "2026-11-29T05:33:33Z",
-     "last_seen_seeders": 2,
+     "last_seen_seeders": 5,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 49.1
+     "score": 50.5
     },
     {
      "title": "Ford.V.Ferrari.2020.WEBRip.720p [Eng]",
@@ -2962,11 +2962,11 @@
      "source": "WEBRip",
      "language": "en",
      "dual_audio": false,
-     "score": 47.5
+     "score": 48.0
     },
     {
-     "title": "Ford.V.Ferrari.2020.WEB-DL [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:b49d80b77d5b64a39540e02857aeb390d0dfc6d3&dn=Ford.V.Ferrari.2020.WEB-DL%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "title": "Ford.V.Ferrari.2019.WEB-DL.2160p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b49d80b77d5b64a39540e02857aeb390d0dfc6d3&dn=Ford.V.Ferrari.2019.WEB-DL.2160p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 13690208256,
      "seeders": 1,
      "added_at": "2026-11-29T05:33:33Z",
@@ -2976,7 +2976,7 @@
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 47.1
+     "score": 40.5
     }
    ]
   },
@@ -2997,7 +2997,7 @@
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 62.0
+     "score": 64.9
     }
    ]
   },
@@ -8497,9 +8497,44 @@
      "score": 42.5
     }
    ]
+  },
+  "538362": {
+   "tmdb_id": 538362,
+   "type": "movie",
+   "title_pt_br": "Na Própria Pele - O Caso Stefano Cucchi",
+   "releases": [
+    {
+     "title": "On.My.Skin.Sulla.Mia.Pelle.2018.WEB-DL.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:5ee040f11cd32318ff1590478170a7f677b2de4f&dn=On.My.Skin.Sulla.Mia.Pelle.2018.WEB-DL.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3650722201,
+     "seeders": 1,
+     "added_at": "2026-12-23T13:08:16Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 45.0
+    },
+    {
+     "title": "On.My.Skin.Sulla.Mia.Pelle.2018.WEB-DL.720p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:c22e7dec3966379a79a3e5bf4e8ac4162d20a2e8&dn=On.My.Skin.Sulla.Mia.Pelle.2018.WEB-DL.720p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1717986918,
+     "seeders": 1,
+     "added_at": "2026-12-23T13:08:16Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 37.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 16
+  "prowlarr_tmdb_page": 17
  }
 }
