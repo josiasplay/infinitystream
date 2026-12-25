@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T10:59:02Z",
- "total_titles": 239,
+ "generated_at": "2026-12-25T13:05:25Z",
+ "total_titles": 240,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.4,
+     "score": 82.7,
      "seeders": 366,
      "last_seen_seeders": 366
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 85.2,
+     "score": 85.1,
      "seeders": 513,
      "last_seen_seeders": 513
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 72.0,
+     "score": 73.5,
      "seeders": 102,
      "last_seen_seeders": 102
     }
@@ -3972,9 +3972,9 @@
      "title": "12.Years.A.Slave.2013.1080p [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:b6a44fbb9ba5f09fa8390e3bf5da91e9675a235a&dn=12.Years.A.Slave.2013.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 4939212390,
-     "seeders": 2,
+     "seeders": 1,
      "added_at": "2026-12-04T07:34:17Z",
-     "last_seen_seeders": 2,
+     "last_seen_seeders": 1,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "Unknown",
@@ -8805,9 +8805,44 @@
      "score": 77.9
     }
    ]
+  },
+  "296096": {
+   "tmdb_id": 296096,
+   "type": "movie",
+   "title_pt_br": "Como Eu Era Antes de Você",
+   "releases": [
+    {
+     "title": "Como.Eu.Era.Antes.De.Voce.Me.Before.You.Hc.2016.Webrip.webrip.720p.1080p.x264.Legendado.Download.Torrent",
+     "magnet": "magnet:?xt=urn:btih:40f2b2f1c9f98990055013aca333352162decefb&dn=Como.Eu.Era.Antes.De.Voce.Me.Before.You.Hc.2016.Webrip.webrip.720p.1080p.x264.Legendado.Download.Torrent&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3060164198,
+     "seeders": 1,
+     "added_at": "2026-12-25T13:05:25Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "x264",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 42.0
+    },
+    {
+     "title": "Me.Before.You.2016.WEB-DL [Eng]",
+     "magnet": "magnet:?xt=urn:btih:72e79b630c3eeaf2f458e96d6a814e1e97b598c8&dn=Me.Before.You.2016.WEB-DL%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3897682821,
+     "seeders": 1,
+     "added_at": "2026-12-25T13:05:25Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 25.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 22
+  "prowlarr_tmdb_page": 23
  }
 }
