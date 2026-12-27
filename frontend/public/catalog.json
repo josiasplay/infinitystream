@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T19:59:54Z",
- "total_titles": 254,
+ "generated_at": "2026-12-27T21:57:01Z",
+ "total_titles": 256,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.9,
+     "score": 83.2,
      "seeders": 391,
      "last_seen_seeders": 391
     }
@@ -52,7 +52,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 85.0,
+     "score": 85.2,
      "seeders": 517,
      "last_seen_seeders": 517
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 74.1,
+     "score": 73.8,
      "seeders": 106,
      "last_seen_seeders": 106
     }
@@ -4629,25 +4629,53 @@
    "releases": [
     {
      "title": "Knives.Out.2020.BluRay.1080p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:2fb28629e16782308ea6947d0702fbb3e8a6ce68&dn=Knives.Out.2020.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 2684354560,
-     "seeders": 2,
-     "added_at": "2026-12-06T23:58:22Z",
-     "last_seen_seeders": 2,
+     "magnet": "magnet:?xt=urn:btih:6cc66efdbb060ec024415221cc746628afd1d0d3&dn=Knives.Out.2020.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 9341553868,
+     "seeders": 3,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 3,
      "quality": "1080p",
      "codec": "Unknown",
      "source": "BluRay",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 64.9
+     "score": 67.0
     },
     {
-     "title": "Knives.Out.2019.WEB-DL",
-     "magnet": "magnet:?xt=urn:btih:93e4f584d93213d7b37a787783902c29f6a5a441&dn=Knives.Out.2019.WEB-DL&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "title": "Knives.Out.2020.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ef3227db9acaa111a30972e0b4ec20d57f2141b0&dn=Knives.Out.2020.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1610612736,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    },
+    {
+     "title": "Knives.Out.2019.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:80f0ab507fca4df3ce8b700e41cca2f578721cc8&dn=Knives.Out.2019.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2415919104,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    },
+    {
+     "title": "Knives.Out.2019.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:93e4f584d93213d7b37a787783902c29f6a5a441&dn=Knives.Out.2019.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 1342177280,
-     "seeders": 0,
+     "seeders": 1,
      "added_at": "2026-12-06T23:58:22Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "SD",
      "codec": "Unknown",
      "source": "WEB-DL",
@@ -9362,9 +9390,149 @@
      "score": 68.6
     }
    ]
+  },
+  "316029": {
+   "tmdb_id": 316029,
+   "type": "movie",
+   "title_pt_br": "O Rei do Show",
+   "releases": [
+    {
+     "title": "The.Greatest.Showman.2018.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:6ed6916f25a3db82a0e8da92c5dbecbad0504382&dn=The.Greatest.Showman.2018.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 984612864,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
+    },
+    {
+     "title": "The.Greatest.Showman.2018.BluRay.720p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:056878e80919cdfde28300dd797010bc4668b1e0&dn=The.Greatest.Showman.2018.BluRay.720p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1954210119,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 54.5
+    },
+    {
+     "title": "The.Greatest.Showman.2018.WEBRip.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:154248c65625b9a0354a388dd668d5a50f8565b7&dn=The.Greatest.Showman.2018.WEBRip.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4649302097,
+     "seeders": 2,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 2,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 44.9
+    },
+    {
+     "title": "The.Greatest.Showman.2018.WEBRip.720p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:bf04c71c4f013126f9672cadc96abf4500251846&dn=The.Greatest.Showman.2018.WEBRip.720p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 4617089843,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 34.5
+    },
+    {
+     "title": "The.Greatest.Showman.2018.WEBRip [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ea309bbcb37e1bc07a0b3e81a7d5924b1eca68b8&dn=The.Greatest.Showman.2018.WEBRip%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3328599654,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEBRip",
+     "language": "en",
+     "dual_audio": false,
+     "score": 22.5
+    }
+   ]
+  },
+  "435129": {
+   "tmdb_id": 435129,
+   "type": "movie",
+   "title_pt_br": "A Ganha-Pão",
+   "releases": [
+    {
+     "title": "The.Breadwinner.2018.BluRay.1080p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:200b80993bf013444e506d5e10a29a061125d6bd&dn=The.Breadwinner.2018.BluRay.1080p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1921997864,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 47.0
+    },
+    {
+     "title": "The.Breadwinner.2018.BluRay.720p [Eng]",
+     "magnet": "magnet:?xt=urn:btih:67fc12af5e04b327c2676354f95b004fac15b758&dn=The.Breadwinner.2018.BluRay.720p%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1224065679,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 39.5
+    },
+    {
+     "title": "The.Breadwinner.2018.BDRip [Eng]",
+     "magnet": "magnet:?xt=urn:btih:8a1356e04e772efacba6753fe38d39bba382051a&dn=The.Breadwinner.2018.BDRip%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 278921216,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "en",
+     "dual_audio": false,
+     "score": 27.5
+    },
+    {
+     "title": "The.Breadwinner.2018.WEB-DL [Eng]",
+     "magnet": "magnet:?xt=urn:btih:dcb4f225bdf10c181acbb0016559337621c92e06&dn=The.Breadwinner.2018.WEB-DL%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-27T21:57:01Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "en",
+     "dual_audio": false,
+     "score": 25.5
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 29
+  "prowlarr_tmdb_page": 30
  }
 }
