@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T00:18:20Z",
- "total_titles": 264,
+ "generated_at": "2026-12-29T01:32:31Z",
+ "total_titles": 267,
  "titles": {
   "45745": {
    "tmdb_id": 45745,
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 83.2,
+     "score": 83.1,
      "seeders": 385,
      "last_seen_seeders": 385
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 73.9,
+     "score": 73.4,
      "seeders": 101,
      "last_seen_seeders": 101
     }
@@ -5017,15 +5017,15 @@
      "source": "Unknown",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 45.4
+     "score": 47.5
     },
     {
      "title": "The.Perks.Of.Being.A.Wallflower.2012.720p.HD [Eng]",
      "magnet": "magnet:?xt=urn:btih:0e453ad436c01280b05714ad637aaf1f1209a151&dn=The.Perks.Of.Being.A.Wallflower.2012.720p.HD%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
-     "size": 852827832,
-     "seeders": 0,
+     "size": 2684354560,
+     "seeders": 1,
      "added_at": "2026-12-08T17:41:46Z",
-     "last_seen_seeders": 0,
+     "last_seen_seeders": 1,
      "quality": "720p",
      "codec": "Unknown",
      "source": "Unknown",
@@ -5045,15 +5045,29 @@
      "title": "L.A.Confidential.1997.WEB-DL.1080p.x264 [Brazilian] [Eng]",
      "magnet": "magnet:?xt=urn:btih:c767e9685abc6867f2018fa28e5ff1058ea40100&dn=L.A.Confidential.1997.WEB-DL.1080p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 3178275799,
-     "seeders": 10,
+     "seeders": 6,
      "added_at": "2026-12-08T17:41:46Z",
-     "last_seen_seeders": 10,
+     "last_seen_seeders": 6,
      "quality": "1080p",
      "codec": "x264",
      "source": "WEB-DL",
      "language": "pt-BR",
      "dual_audio": false,
-     "score": 70.9
+     "score": 69.1
+    },
+    {
+     "title": "L.A.Confidential.1997.BluRay.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:ea544b74ccde24a972d7465f1af39c20ade4890b&dn=L.A.Confidential.1997.BluRay.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 3049426780,
+     "seeders": 1,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 1,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.0
     }
    ]
   },
@@ -9764,9 +9778,128 @@
      "score": 62.0
     }
    ]
+  },
+  "391": {
+   "tmdb_id": 391,
+   "type": "movie",
+   "title_pt_br": "Por um Punhado de Dólares",
+   "releases": [
+    {
+     "title": "Per.Un.Pugno.Di.Dollari.1964.BRrip.720p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:1c3d705b86e555d651b35a7f450db11426eae9cd&dn=Per.Un.Pugno.Di.Dollari.1964.BRrip.720p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 967835648,
+     "seeders": 5,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 5,
+     "quality": "720p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 62.5
+    }
+   ]
+  },
+  "29154": {
+   "tmdb_id": 29154,
+   "type": "movie",
+   "title_pt_br": "O Preço do Desafio",
+   "releases": [
+    {
+     "title": "Stand.And.Deliver.1988.WEB-DL [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:85cd0c818e183b6369f11a025e5f71a3e18e7d1a&dn=Stand.And.Deliver.1988.WEB-DL%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2684354560,
+     "seeders": 1,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 1,
+     "quality": "SD",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 40.5
+    }
+   ]
+  },
+  "10193": {
+   "tmdb_id": 10193,
+   "type": "movie",
+   "title_pt_br": "Toy Story 3",
+   "releases": [
+    {
+     "title": "Toy.Story.3.2010.BLURAY.1080P [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:9104a2c9e91451125ccfabf7e0b22ba0bd242eee&dn=Toy.Story.3.2010.BLURAY.1080P%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1599875317,
+     "seeders": 46,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 46,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 84.8
+    },
+    {
+     "title": "Toy.Story.3.2010.WEB-DL.1080P [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:2ab2e49b1bfb82dbe7917932b4d8c6563af3cf44&dn=Toy.Story.3.2010.WEB-DL.1080P%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 2813203578,
+     "seeders": 7,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 7,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "WEB-DL",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 70.0
+    },
+    {
+     "title": "Toy.Story.3.2010.4k [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:561c6ba6639ce024276f6a7b37d902fa88b2d232&dn=Toy.Story.3.2010.4k%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 10286446673,
+     "seeders": 5,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 5,
+     "quality": "4K",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 64.0
+    },
+    {
+     "title": "Toy.Story.3.2010.BRRip.720p.x264 [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:b9076d924d5d05cd532bf9268dda8ed772c173de&dn=Toy.Story.3.2010.BRRip.720p.x264%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 85698,
+     "seeders": 4,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 4,
+     "quality": "720p",
+     "codec": "x264",
+     "source": "BluRay",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 61.1
+    },
+    {
+     "title": "Toy.Story.3.2010.1080p [Brazilian]",
+     "magnet": "magnet:?xt=urn:btih:57b9964c556fd91858192538159494027b2f459a&dn=Toy.Story.3.2010.1080p%20%5BBrazilian%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "size": 1503238553,
+     "seeders": 3,
+     "added_at": "2026-12-29T01:32:31Z",
+     "last_seen_seeders": 3,
+     "quality": "1080p",
+     "codec": "Unknown",
+     "source": "Unknown",
+     "language": "pt-BR",
+     "dual_audio": false,
+     "score": 55.0
+    }
+   ]
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 32
+  "prowlarr_tmdb_page": 33
  }
 }
