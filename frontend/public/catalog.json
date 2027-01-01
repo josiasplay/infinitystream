@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:13:22Z",
+ "generated_at": "2027-01-01T05:21:01Z",
  "total_titles": 275,
  "titles": {
   "45745": {
@@ -19,7 +19,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 82.9,
+     "score": 83.4,
      "seeders": 405,
      "last_seen_seeders": 405
     }
@@ -85,7 +85,7 @@
      "codec": "x264",
      "source": "WEB-DL",
      "dual_audio": false,
-     "score": 73.7,
+     "score": 73.4,
      "seeders": 101,
      "last_seen_seeders": 101
     }
@@ -6398,8 +6398,8 @@
    "title_pt_br": "Por Toda a Minha Vida",
    "releases": [
     {
-     "title": "All.My.Life.2021.WEB-DL.1080p [Brazilian] [Eng]",
-     "magnet": "magnet:?xt=urn:btih:4cda44bdf16b8109b0151d8a90dbd39598292c10&dn=All.My.Life.2021.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+     "title": "All.My.Life.2020.WEB-DL.1080p [Brazilian] [Eng]",
+     "magnet": "magnet:?xt=urn:btih:4cda44bdf16b8109b0151d8a90dbd39598292c10&dn=All.My.Life.2020.WEB-DL.1080p%20%5BBrazilian%5D%20%5BEng%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.webtorrent.dev&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
      "size": 2738041651,
      "seeders": 1,
      "added_at": "2026-12-15T00:30:39Z",
@@ -10237,6 +10237,6 @@
   }
  },
  "_state": {
-  "prowlarr_tmdb_page": 41
+  "prowlarr_tmdb_page": 42
  }
 }
